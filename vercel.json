@@ -4,9 +4,18 @@
     "silent": true
   },
   "env": {
-    "NODE_OPTIONS": "--experimental-require-module"
+    "NODE_OPTIONS": "--experimental-require-module",
+    "WALINE_ADMIN_MODULE_ASSET_URL": "/admin-theme-loader.js"
   },
   "builds": [
+    {
+      "src": "admin-theme.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "admin-theme-loader.js",
+      "use": "@vercel/static"
+    },
     {
       "src": "robots.txt",
       "use": "@vercel/static"
@@ -27,10 +36,22 @@
     {
       "source": "/api/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, PUT, DELETE, OPTIONS" },
-        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, X-Requested-With" },
-        { "key": "Access-Control-Max-Age", "value": "86400" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET, POST, PUT, DELETE, OPTIONS"
+        },
+        {
+          "key": "Access-Control-Allow-Headers",
+          "value": "Content-Type, Authorization, X-Requested-With"
+        },
+        {
+          "key": "Access-Control-Max-Age",
+          "value": "86400"
+        }
       ]
     }
   ],
