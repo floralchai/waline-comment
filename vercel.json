@@ -57,7 +57,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!robots\\\\.txt$|admin-theme\\\\.css$|admin-theme-loader\\\\.js$).*)",
+      "source": "/((?!robots\\.txt$|admin-theme\\.css$|admin-theme-loader\\.js$).*)",
       "destination": "index.cjs"
     }
   ]
