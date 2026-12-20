@@ -6,6 +6,6 @@
     "node": "26.x"
   },
   "dependencies": {
-    "@waline/vercel": "latest"
+    "@waline/vercel": "1.44.1"
   }
 }
